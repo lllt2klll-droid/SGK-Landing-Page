@@ -15,10 +15,11 @@ window.SITE_CONFIG = {
   // Trang phát hành chứa bộ cài Setup và bản Portable.
   releaseUrl: "https://github.com/lllt2klll-droid/book-update/releases",
 
-  // Tải trực tiếp bản Portable mới nhất. GitHub Pages không nên chứa file .exe
+  // Tải trực tiếp bản Portable 1.0.3. GitHub Pages không nên chứa file .exe
   // ~100 MB, vì vậy file được phát hành qua GitHub Releases.
+  // Lưu ý: tên asset trên GitHub dùng dấu chấm, không dùng dấu cách.
   portableUrl:
-    "https://github.com/lllt2klll-droid/book-update/releases/latest/download/SGK%20Teacher%20Workspace%20Portable%201.0.3.exe",
+    "https://github.com/lllt2klll-droid/book-update/releases/download/v1.0.3/SGK.Teacher.Workspace.Portable.1.0.3.exe",
 
   changelog: [
     "Thêm nhiều sách cùng lúc: chọn hoặc kéo-thả tối đa 60 file mỗi lần",

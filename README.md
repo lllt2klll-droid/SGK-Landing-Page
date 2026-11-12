@@ -75,22 +75,24 @@ version: "1.0.4",
 releaseDate: "...",
 fileSize: "...",
 sha256: "...",
-portableUrl: ".../releases/latest/download/SGK%20Teacher%20Workspace%20Portable%201.0.4.exe",
+portableUrl: ".../releases/download/v1.0.4/SGK.Teacher.Workspace.Portable.1.0.4.exe",
 changelog: [ ... ],
 ```
 
-Các vị trí hiển thị phiên bản và link tải trong `index.html` sẽ tự cập nhật khi tải lại trang.
-Nhớ đổi cả tên file trong `portableUrl` nếu tên artifact thay đổi.
+Các vị trí hiển thị phiên bản và link tải trong `index.html` sẽ tự cập nhật khi tải lại trang
+(nhớ sửa cả `href` dự phòng trong `index.html` nếu đổi phiên bản).
+Tên asset trên GitHub Releases dùng dấu chấm (`SGK.Teacher.Workspace.Portable.1.0.3.exe`),
+**không dùng dấu cách** — dùng sai tên sẽ bị lỗi 404.
 
 ## Lưu ý về file tải xuống
 
 - File Portable 1.0.3 nặng khoảng **100 MB**, vượt giới hạn file của GitHub Pages/repo thường.
   Vì vậy file `.exe` **không đặt trong thư mục này**; nút tải trỏ tới GitHub Releases của repo
   [`book-update`](https://github.com/lllt2klll-droid/book-update/releases).
-- Nút **Tải Portable 1.0.3** dùng dạng link:
-  `https://github.com/lllt2klll-droid/book-update/releases/latest/download/<tên-file>.exe`
-  nên cần đảm bảo release mới nhất có đúng tên file này. Nếu chưa có, dùng nút
-  **Trang phát hành & bộ cài Setup**.
+- Nút **Tải Portable 1.0.3** dùng link trực tiếp, ghim đúng bản phát hành:
+  `https://github.com/lllt2klll-droid/book-update/releases/download/v1.0.3/SGK.Teacher.Workspace.Portable.1.0.3.exe`
+- Nút **Trang phát hành & bộ cài Setup** trỏ tới
+  `https://github.com/lllt2klll-droid/book-update/releases`.
 - Nút **Ứng dụng web** trỏ tới `https://lllt2klll-droid.github.io/SGKAPP/?app=1`.
   Nếu deploy app ở địa chỉ khác, sửa `appUrl` trong `assets/site-config.js`.
 
