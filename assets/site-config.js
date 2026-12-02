@@ -6,8 +6,8 @@
 window.SITE_CONFIG = {
   version: "1.0.3",
   releaseDate: "11/11/2026",
-  fileSize: "100 MB",
-  sha256: "982B4423B881B3D3E7B37F12C580702183EF9509D01E30665607623AA73FBB61",
+  fileSize: "113 MB",
+  sha256: "CBB0AFDBD001BBDAD29EF3CEE2955061451CD657E089D6AB7B25CC8427071E1D",
 
   // Ứng dụng web đã deploy trên GitHub Pages của repo SGKAPP.
   appUrl: "https://lllt2klll-droid.github.io/SGKAPP/?app=1",
