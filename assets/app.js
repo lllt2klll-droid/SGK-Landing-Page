@@ -31,8 +31,10 @@
     if (config.releaseUrl) link.href = config.releaseUrl;
   });
 
+  // Nút tải chính ưu tiên bản Setup (cài đặt, có shortcut Desktop + icon).
   document.querySelectorAll('[data-link="portable"]').forEach((link) => {
-    if (config.portableUrl) link.href = config.portableUrl;
+    const url = config.setupUrl || config.portableUrl;
+    if (url) link.href = url;
   });
 
   const changelog = document.querySelector("[data-changelog]");

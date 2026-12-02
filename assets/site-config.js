@@ -15,17 +15,22 @@ window.SITE_CONFIG = {
   // Trang phát hành chứa bộ cài Setup và bản Portable.
   releaseUrl: "https://github.com/lllt2klll-droid/book-update/releases",
 
-  // Tải trực tiếp bản Portable 1.0.3. GitHub Pages không nên chứa file .exe
-  // ~100 MB, vì vậy file được phát hành qua GitHub Releases.
+  // Tải trực tiếp bản Setup 1.0.3 (bộ cài, tự tạo shortcut trên Desktop
+  // kèm icon ứng dụng). GitHub Pages không nên chứa file .exe ~100 MB,
+  // vì vậy file được phát hành qua GitHub Releases.
   // Lưu ý: tên asset trên GitHub dùng dấu chấm, không dùng dấu cách.
+  setupUrl:
+    "https://github.com/lllt2klll-droid/book-update/releases/download/v1.0.3/SGK.Teacher.Workspace.Setup.1.0.3.exe",
+
+  // Bản Portable (chạy một file, không cài đặt) vẫn có trên trang phát hành.
   portableUrl:
     "https://github.com/lllt2klll-droid/book-update/releases/download/v1.0.3/SGK.Teacher.Workspace.Portable.1.0.3.exe",
 
   changelog: [
-    "Thêm nhiều sách cùng lúc: chọn hoặc kéo-thả tối đa 60 file mỗi lần",
-    "Bảng thêm hàng loạt: xem tiến trình, sửa tiêu đề từng file, thử lại file lỗi",
-    "PDF trên máy có thể chọn “Chỉ liên kết file gốc” cho cả loạt — không sao chép",
-    "Tự gợi ý tiêu đề, lớp, môn cho từng file khi thêm hàng loạt",
-    "Giữ nguyên luồng xem trước khi chỉ thêm một sách",
+    "Trợ lý giọng nói mèo nổi trong app — gọi và điều khiển bằng giọng nói",
+    "Đọc sách bằng giọng nói: lật trang, tìm kiếm, điều khiển trình đọc",
+    "Tìm kiếm toàn cục nhanh hơn trong mọi thư mục sách",
+    "Giao diện trợ lý AI tinh chỉnh, hiển thị tốt hơn trên mọi màn hình",
+    "Sửa lỗi và ổn định tổng thể",
   ],
 };
